@@ -46,6 +46,21 @@ mrs_bumper:
 mrs_cmake:
   ubuntu:
   - ros-jazzy-mrs-cmake
+mrs_dynamics_simulator:
+  ubuntu:
+  - ros-jazzy-mrs-dynamics-simulator
+mrs_dynamics_simulator_core:
+  ubuntu:
+  - ros-jazzy-mrs-dynamics-simulator-core
+mrs_dynamics_simulator_msgs:
+  ubuntu:
+  - ros-jazzy-mrs-dynamics-simulator-msgs
+mrs_dynamics_simulator_plugins:
+  ubuntu:
+  - ros-jazzy-mrs-dynamics-simulator-plugins
+mrs_dynamics_simulator_vehicles:
+  ubuntu:
+  - ros-jazzy-mrs-dynamics-simulator-vehicles
 mrs_errorgraph_viewer:
   ubuntu:
   - ros-jazzy-mrs-errorgraph-viewer
@@ -91,18 +106,12 @@ mrs_octomap_server:
 mrs_odometry_republisher:
   ubuntu:
   - ros-jazzy-mrs-odometry-republisher
-mrs_open_vins_core:
-  ubuntu:
-  - ros-jazzy-mrs-open-vins-core
 mrs_open_vins_estimator_plugin:
   ubuntu:
   - ros-jazzy-mrs-open-vins-estimator-plugin
 mrs_pcl_tools:
   ubuntu:
   - ros-jazzy-mrs-pcl-tools
-mrs_point_lio_core:
-  ubuntu:
-  - ros-jazzy-mrs-point-lio-core
 mrs_point_lio_estimator_plugin:
   ubuntu:
   - ros-jazzy-mrs-point-lio-estimator-plugin
@@ -184,12 +193,6 @@ mrs_uav_state_estimators:
 mrs_uav_status:
   ubuntu:
   - ros-jazzy-mrs-uav-status
-mrs_uav_system:
-  ubuntu:
-  - ros-jazzy-mrs-uav-system
-mrs_uav_system_full:
-  ubuntu:
-  - ros-jazzy-mrs-uav-system-full
 mrs_uav_testing:
   ubuntu:
   - ros-jazzy-mrs-uav-testing
@@ -235,8 +238,8 @@ mrs_point_lio_core:
 mrs_open_vins_core:
     ubuntu: [ros-jazzy-mrs-open-vins-core]
 
-mrs_uav_system_full:
-    ubuntu: [ros-jazzy-mrs-uav-system-full]
 mrs_uav_system:
     ubuntu: [ros-jazzy-mrs-uav-system]
+mrs_uav_system_full:
+    ubuntu: [ros-jazzy-mrs-uav-system-full]
 
