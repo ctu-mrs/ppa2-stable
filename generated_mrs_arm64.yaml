@@ -46,6 +46,21 @@ mrs_bumper:
 mrs_cmake:
   ubuntu:
   - ros-jazzy-mrs-cmake
+mrs_dynamics_simulator:
+  ubuntu:
+  - ros-jazzy-mrs-dynamics-simulator
+mrs_dynamics_simulator_core:
+  ubuntu:
+  - ros-jazzy-mrs-dynamics-simulator-core
+mrs_dynamics_simulator_msgs:
+  ubuntu:
+  - ros-jazzy-mrs-dynamics-simulator-msgs
+mrs_dynamics_simulator_plugins:
+  ubuntu:
+  - ros-jazzy-mrs-dynamics-simulator-plugins
+mrs_dynamics_simulator_vehicles:
+  ubuntu:
+  - ros-jazzy-mrs-dynamics-simulator-vehicles
 mrs_errorgraph_viewer:
   ubuntu:
   - ros-jazzy-mrs-errorgraph-viewer
